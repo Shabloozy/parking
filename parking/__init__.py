@@ -2,7 +2,7 @@
 
 FREE_MINUTES = 15
 PER_HOUR = 6
-DAY = 49
+DAY = 48
 
 
 def fee(minutes: int) -> int:
